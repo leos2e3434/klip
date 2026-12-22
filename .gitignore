@@ -1,0 +1,8 @@
+# Carpetas de compilación y publicación de Visual Studio / .NET
+bin/
+obj/
+.vs/
+InstallerOutput/
+
+# Modelo ONNX pesado (supera el límite de 100 MB de GitHub)
+Assets/rmbg14.onnx
